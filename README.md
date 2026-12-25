@@ -1,7 +1,7 @@
 <!--START_SECTION:stats-->
 | Total Stars | Total Commits | Current Streak | Longest Streak |
 |:---:|:---:|:---:|:---:|
-| 389 | 7206 | 1 days | 59 days |
+| 389 | 7206 | 0 days | 59 days |
 
 **Top Languages:**
 
